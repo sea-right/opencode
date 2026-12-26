@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1400" width="900" height="1400">
+  <title>屈原行吟图</title>
+  <desc>水墨写意：屈原高冠长袍、腰佩长剑，行吟于汨罗江畔。</desc>
+  <defs>
+    <linearGradient id="paperGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6efdf"/>
+      <stop offset="0.55" stop-color="#f1e7d2"/>
+      <stop offset="1" stop-color="#eadfc7"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c7c7" stop-opacity="0"/>
+      <stop offset="0.07" stop-color="#b9c7c7" stop-opacity="0.58"/>
+      <stop offset="0.45" stop-color="#cfd9d6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#dfe4dc" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="mountainGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5e6f70" stop-opacity="0.6"/>
+      <stop offset="0.6" stop-color="#8d9b99" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#c2c9c1" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="robeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eae6d8"/>
+      <stop offset="0.55" stop-color="#d2d4cb"/>
+      <stop offset="1" stop-color="#adb8b9"/>
+    </linearGradient>
+    <linearGradient id="sleeveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e0d2"/>
+      <stop offset="0.6" stop-color="#c8cec8"/>
+      <stop offset="1" stop-color="#a5b1b3"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="78%">
+      <stop offset="0" stop-color="#6b5a3a" stop-opacity="0"/>
+      <stop offset="0.68" stop-color="#6b5a3a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6b5a3a" stop-opacity="0.3"/>
+    </radialGradient>
+
+    <filter id="blur2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <filter id="blur4" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="blur10" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="brush" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="brushFine" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.32  0 0 0 0 0.26  0 0 0 0 0.18  0 0 0 0.09 0"/>
+    </filter>
+
+    <g id="reed">
+      <path d="M0 0 C 6 -90, -8 -190, 6 -290" stroke="#3f403b" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M0 -60 C -30 -92, -52 -100, -74 -132 C -50 -112, -24 -100, 2 -84 Z" fill="#5a615c" opacity="0.72"/>
+      <path d="M2 -120 C 34 -150, 52 -168, 70 -204 C 46 -180, 24 -160, 0 -146 Z" fill="#4e5651" opacity="0.68"/>
+      <path d="M-2 -190 C -28 -216, -44 -234, -58 -268 C -38 -244, -18 -224, 4 -210 Z" fill="#5a615c" opacity="0.62"/>
+      <path d="M4 -238 C 26 -256, 40 -274, 50 -300 C 34 -278, 18 -262, 2 -252 Z" fill="#4e5651" opacity="0.58"/>
+      <path d="M6 -290 C 0 -318, -8 -338, -14 -364 C -4 -342, 4 -322, 10 -300 Z" fill="#b7b1a2" opacity="0.82"/>
+      <path d="M6 -290 C 12 -322, 20 -340, 30 -362 C 22 -334, 14 -316, 8 -296 Z" fill="#c6c0b2" opacity="0.78"/>
+      <path d="M6 -292 C 8 -318, 12 -340, 10 -370" stroke="#8f897b" stroke-width="1.2" fill="none" opacity="0.8"/>
+      <path d="M0 -30 C -26 -46, -40 -52, -58 -72 C -38 -58, -18 -48, 2 -42 Z" fill="#5a615c" opacity="0.55"/>
+    </g>
+  </defs>
+
+  <!-- 宣纸底 -->
+  <rect width="900" height="1400" fill="url(#paperGrad)"/>
+
+  <!-- 远山 -->
+  <g filter="url(#blur4)">
+    <path d="M0 520 C 70 478, 120 496, 180 446 C 230 404, 272 452, 326 462 C 388 474, 430 420, 498 448 C 556 472, 600 448, 660 468 C 720 488, 780 448, 840 478 C 872 494, 890 502, 900 510 L 900 600 L 0 600 Z" fill="url(#mountainGrad)" opacity="0.8"/>
+    <path d="M0 566 C 70 528, 140 546, 204 514 C 262 486, 312 524, 380 544 C 450 564, 520 524, 590 544 C 660 564, 740 532, 820 552 C 860 562, 882 568, 900 564 L 900 620 L 0 620 Z" fill="#7d8a88" opacity="0.42"/>
+  </g>
+  <path d="M0 548 C 90 512, 150 528, 220 500 C 270 480, 310 512, 360 528 C 420 546, 480 520, 540 532" fill="none" stroke="#4f6061" stroke-width="1.6" opacity="0.28" filter="url(#brush)"/>
+
+  <!-- 江雾 -->
+  <g filter="url(#blur10)">
+    <ellipse cx="450" cy="588" rx="520" ry="34" fill="#f7f1e2" opacity="0.92"/>
+    <ellipse cx="300" cy="618" rx="380" ry="26" fill="#f6efdf" opacity="0.8"/>
+    <ellipse cx="680" cy="606" rx="300" ry="24" fill="#f6efdf" opacity="0.75"/>
+  </g>
+
+  <!-- 江面 -->
+  <rect x="0" y="590" width="900" height="640" fill="url(#waterGrad)"/>
+  <ellipse cx="450" cy="596" rx="500" ry="20" fill="#f5eedd" opacity="0.8" filter="url(#blur10)"/>
+  <g stroke="#7d9091" fill="none" stroke-linecap="round">
+    <path d="M80 700 C 150 696, 210 704, 280 700" stroke-width="1.6" opacity="0.28"/>
+    <path d="M420 690 C 500 686, 580 694, 660 690" stroke-width="1.8" opacity="0.25"/>
+    <path d="M140 748 C 220 744, 300 752, 380 748" stroke-width="1.4" opacity="0.22"/>
+    <path d="M560 760 C 630 756, 700 764, 770 760" stroke-width="1.5" opacity="0.22"/>
+    <path d="M40 800 C 110 796, 180 804, 250 800" stroke-width="1.4" opacity="0.2"/>
+    <path d="M470 812 C 560 808, 650 816, 740 812" stroke-width="1.6" opacity="0.2"/>
+    <path d="M220 860 C 300 856, 380 864, 460 860" stroke-width="1.3" opacity="0.17"/>
+    <path d="M600 880 C 660 876, 720 884, 790 880" stroke-width="1.4" opacity="0.16"/>
+    <path d="M90 930 C 180 926, 270 934, 360 930" stroke-width="1.4" opacity="0.15"/>
+    <path d="M520 960 C 600 956, 680 964, 760 960" stroke-width="1.5" opacity="0.15"/>
+    <path d="M180 1010 C 280 1006, 380 1014, 480 1010" stroke-width="1.3" opacity="0.14"/>
+    <path d="M600 1040 C 680 1036, 760 1044, 850 1040" stroke-width="1.4" opacity="0.13"/>
+    <path d="M60 1080 C 160 1076, 260 1084, 360 1080" stroke-width="1.4" opacity="0.12"/>
+  </g>
+
+  <!-- 远舟 -->
+  <g transform="translate(628, 668)" opacity="0.62" filter="url(#brushFine)">
+    <path d="M-52 8 C -34 18, 30 18, 52 4 C 34 11, -28 12, -46 4 Z" fill="#3f403b"/>
+    <path d="M-4 -10 L 4 -24 L 13 -10 Z" fill="#33342f"/>
+    <path d="M4 -10 L 4 4" stroke="#33342f" stroke-width="2.4" fill="none"/>
+    <path d="M4 -4 L 34 14" stroke="#3f403b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M-30 20 C -10 24, 18 24, 38 18" stroke="#6e7c7c" stroke-width="1.4" fill="none" opacity="0.6"/>
+    <path d="M-44 26 C -20 31, 20 30, 44 24" stroke="#6e7c7c" stroke-width="1.2" fill="none" opacity="0.4"/>
+  </g>
+
+  <!-- 远处飞鸟 -->
+  <g stroke="#2f2e2b" fill="none" stroke-width="2" stroke-linecap="round" opacity="0.72">
+    <path d="M232 356 C 240 348, 248 348, 254 356 C 260 348, 268 348, 276 356"/>
+    <path d="M292 328 C 298 322, 304 322, 309 328 C 314 322, 320 322, 326 328"/>
+    <path d="M268 386 C 272 381, 277 381, 281 386 C 285 381, 290 381, 294 386"/>
+  </g>
+
+  <!-- 远岸芦影 -->
+  <g opacity="0.18" filter="url(#blur2)">
+    <use href="#reed" transform="translate(720, 676) scale(0.34)"/>
+    <use href="#reed" transform="translate(742, 680) scale(0.28)"/>
+    <use href="#reed" transform="translate(764, 684) scale(0.38)"/>
+    <use href="#reed" transform="translate(790, 690) scale(0.3)"/>
+  </g>
+
+  <!-- 江岸 -->
+  <path d="M0 1168 C 140 1146, 280 1142, 420 1152 C 560 1162, 700 1202, 820 1232 C 860 1242, 886 1240, 900 1234 L 900 1400 L 0 1400 Z" fill="#e7dcc4" opacity="0.92"/>
+  <path d="M0 1168 C 140 1146, 280 1142, 420 1152 C 560 1162, 700 1202, 820 1232 C 860 1242, 886 1240, 900 1234" fill="none" stroke="#55534a" stroke-width="2" opacity="0.5" filter="url(#brush)"/>
+  <path d="M40 1196 C 160 1178, 300 1178, 430 1188" fill="none" stroke="#7d7663" stroke-width="1.4" opacity="0.35"/>
+  <path d="M520 1198 C 640 1218, 760 1248, 880 1262" fill="none" stroke="#7d7663" stroke-width="1.4" opacity="0.32"/>
+
+  <!-- 近岸水纹 -->
+  <g stroke="#7d9091" fill="none" stroke-linecap="round" opacity="0.35">
+    <path d="M470 1178 C 530 1174, 590 1182, 650 1180" stroke-width="1.5"/>
+    <path d="M540 1196 C 600 1192, 660 1200, 720 1198" stroke-width="1.4" opacity="0.7"/>
+  </g>
+
+  <!-- 岸石（左） -->
+  <g filter="url(#brush)">
+    <path d="M0 1238 C 52 1214, 122 1226, 172 1272 C 196 1294, 206 1328, 186 1360 C 122 1374, 52 1364, 0 1344 Z" fill="#7f8783" opacity="0.42"/>
+    <path d="M0 1238 C 52 1214, 122 1226, 172 1272 C 196 1294, 206 1328, 186 1360" fill="none" stroke="#3f4543" stroke-width="3" opacity="0.55"/>
+    <path d="M40 1268 C 78 1256, 118 1268, 144 1298" fill="none" stroke="#3f4543" stroke-width="2" opacity="0.4"/>
+    <path d="M22 1310 C 64 1300, 106 1312, 134 1334" fill="none" stroke="#3f4543" stroke-width="1.8" opacity="0.35"/>
+  </g>
+
+  <!-- 岸石（右） -->
+  <g filter="url(#brush)">
+    <path d="M770 1352 C 800 1296, 848 1272, 900 1276 L 900 1400 L 706 1400 C 720 1378, 742 1362, 770 1352 Z" fill="#78807c" opacity="0.45"/>
+    <path d="M770 1352 C 800 1296, 848 1272, 900 1276" fill="none" stroke="#3f4543" stroke-width="3" opacity="0.5"/>
+  </g>
+
+  <!-- 芦苇（右丛） -->
+  <g opacity="0.92">
+    <use href="#reed" transform="translate(836, 1262) scale(1.1)"/>
+    <use href="#reed" transform="translate(800, 1272) scale(-0.86, 0.95)"/>
+    <use href="#reed" transform="translate(766, 1276) scale(1.22)"/>
+    <use href="#reed" transform="translate(728, 1270) scale(-1.0, 1.08)"/>
+    <use href="#reed" transform="translate(694, 1262) scale(0.92)"/>
+    <use href="#reed" transform="translate(664, 1252) scale(0.7)"/>
+    <use href="#reed" transform="translate(874, 1250) scale(-0.72, 0.8)"/>
+  </g>
+
+  <!-- 芦苇（左丛） -->
+  <g opacity="0.85">
+    <use href="#reed" transform="translate(150, 1350) scale(0.95)"/>
+    <use href="#reed" transform="translate(112, 1362) scale(-0.8, 1.05)"/>
+    <use href="#reed" transform="translate(72, 1368) scale(0.78)"/>
+    <use href="#reed" transform="translate(34, 1372) scale(-0.66, 0.85)"/>
+  </g>
+
+  <!-- 香草（兰蕙） -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M560 1320 C 548 1280, 530 1248, 506 1226" stroke="#3e4a44" stroke-width="3" opacity="0.7"/>
+    <path d="M564 1320 C 566 1274, 574 1238, 592 1206" stroke="#46534c" stroke-width="2.6" opacity="0.65"/>
+    <path d="M568 1322 C 582 1290, 604 1266, 632 1252" stroke="#3e4a44" stroke-width="2.4" opacity="0.6"/>
+    <path d="M556 1322 C 540 1298, 520 1282, 496 1274" stroke="#46534c" stroke-width="2.2" opacity="0.55"/>
+    <path d="M574 1324 C 596 1304, 622 1294, 648 1292" stroke="#3e4a44" stroke-width="2" opacity="0.5"/>
+    <path d="M590 1206 C 594 1196, 600 1192, 604 1196 C 600 1202, 596 1208, 592 1214 Z" fill="#6f5a7a" opacity="0.75" stroke="none"/>
+    <path d="M604 1196 C 612 1190, 618 1192, 616 1198 C 610 1200, 604 1202, 598 1204 Z" fill="#8a7391" opacity="0.7" stroke="none"/>
+    <path d="M506 1226 C 500 1218, 496 1218, 494 1224 C 498 1228, 504 1232, 510 1234 Z" fill="#6f5a7a" opacity="0.65" stroke="none"/>
+  </g>
+
+  <!-- 岸边草苔 -->
+  <g stroke="#4f5a4c" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.5">
+    <path d="M214 1176 C 210 1162, 204 1152, 196 1146"/>
+    <path d="M222 1174 C 224 1160, 228 1150, 236 1142"/>
+    <path d="M478 1170 C 474 1158, 468 1150, 460 1144"/>
+    <path d="M486 1172 C 488 1158, 494 1148, 502 1142"/>
+    <path d="M612 1206 C 610 1194, 606 1184, 598 1178"/>
+    <path d="M620 1208 C 624 1196, 630 1186, 638 1180"/>
+  </g>
+
+  <!-- ================= 屈原行吟 ================= -->
+  <g id="quyuan">
+    <!-- 落地淡影 -->
+    <ellipse cx="352" cy="1158" rx="122" ry="12" fill="#5f5746" opacity="0.28" filter="url(#blur4)"/>
+
+    <!-- 后袖（随风后扬） -->
+    <g filter="url(#brushFine)">
+      <path d="M326 792 C 296 806, 272 842, 256 890 C 242 936, 232 988, 222 1036 C 236 1052, 262 1054, 280 1038 C 292 1000, 302 948, 314 900 L 330 850 Z" fill="url(#sleeveGrad)" stroke="#2e3233" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M300 850 C 286 900, 272 960, 256 1020" fill="none" stroke="#59615f" stroke-width="2" opacity="0.5"/>
+      <path d="M312 880 C 300 930, 290 980, 276 1030" fill="none" stroke="#59615f" stroke-width="1.8" opacity="0.42"/>
+      <path d="M226 1038 C 242 1050, 262 1052, 278 1040" fill="none" stroke="#3a4040" stroke-width="2.4" opacity="0.6"/>
+    </g>
+
+    <!-- 双足 -->
+    <g filter="url(#brushFine)">
+      <path d="M298 1126 C 318 1130, 336 1140, 350 1152 C 354 1158, 346 1162, 334 1159 L 298 1149 Z" fill="#25221f"/>
+      <path d="M406 1122 C 428 1126, 448 1136, 464 1150 C 468 1156, 460 1161, 448 1158 L 404 1148 Z" fill="#25221f"/>
+      <path d="M300 1150 L 338 1160 M 406 1149 L 452 1159" stroke="#8b8371" stroke-width="1.4" opacity="0.5"/>
+    </g>
+
+    <!-- 长袍 -->
+    <g filter="url(#brushFine)">
+      <path d="M326 790 C 300 812, 290 856, 296 900 C 302 958, 280 1040, 244 1116 C 262 1142, 294 1150, 320 1138 L 340 1120 C 362 1130, 388 1132, 414 1120 C 420 1078, 426 1016, 422 948 C 418 896, 422 838, 408 796 C 394 778, 348 778, 326 790 Z" fill="url(#robeGrad)" stroke="#2e3233" stroke-width="2.6" stroke-linejoin="round"/>
+      <!-- 衣褶 -->
+      <g fill="none" stroke="#525c5d" stroke-linecap="round">
+        <path d="M330 902 C 322 980, 302 1050, 280 1118" stroke-width="2.2" opacity="0.48"/>
+        <path d="M352 908 C 350 990, 346 1060, 336 1124" stroke-width="2" opacity="0.42"/>
+        <path d="M392 904 C 396 970, 400 1040, 398 1120" stroke-width="2.2" opacity="0.46"/>
+        <path d="M408 862 C 400 900, 392 940, 388 990" stroke-width="1.8" opacity="0.4"/>
+        <path d="M318 930 C 312 1000, 296 1060, 272 1112" stroke-width="1.6" opacity="0.3"/>
+        <path d="M372 930 C 370 1000, 366 1060, 360 1118" stroke-width="1.6" opacity="0.3"/>
+      </g>
+      <!-- 背光墨染 -->
+      <path d="M326 792 C 300 812, 290 856, 296 900 C 302 958, 280 1040, 244 1116 C 262 1142, 294 1150, 320 1138 C 306 1090, 318 1000, 326 920 C 330 870, 332 830, 326 792 Z" fill="#7e8c8f" opacity="0.32" filter="url(#blur2)"/>
+      <!-- 下摆飞白 -->
+      <path d="M248 1118 C 266 1140, 294 1148, 318 1138" fill="none" stroke="#2e3233" stroke-width="3" opacity="0.55"/>
+      <path d="M342 1122 C 364 1130, 388 1132, 412 1122" fill="none" stroke="#2e3233" stroke-width="2.2" opacity="0.45"/>
+    </g>
+
+    <!-- 交领 -->
+    <path d="M356 780 L 384 828 L 402 788 L 392 780 L 384 802 L 368 778 Z" fill="#f5f0e4" stroke="#2f3333" stroke-width="1.4"/>
+    <path d="M340 786 C 356 812, 372 836, 388 854" fill="none" stroke="#2b2f30" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M404 788 C 396 806, 386 824, 374 840" fill="none" stroke="#2b2f30" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- 腰带 -->
+    <path d="M295 898 C 330 910, 390 912, 422 898 L 423 916 C 390 930, 330 928, 293 916 Z" fill="#3d494c" opacity="0.92"/>
+    <path d="M295 898 C 330 910, 390 912, 422 898" fill="none" stroke="#1f2628" stroke-width="1.6" opacity="0.6"/>
+    <!-- 飘带 -->
+    <g filter="url(#brushFine)">
+      <path d="M300 912 C 276 930, 258 964, 238 1004 C 228 1024, 214 1040, 194 1054 C 218 1044, 236 1022, 250 996 C 266 966, 284 940, 306 922 Z" fill="#7d3c32" opacity="0.86"/>
+      <path d="M296 916 C 276 942, 264 976, 250 1012 C 244 1028, 236 1040, 224 1050 C 242 1036, 256 1010, 266 980 C 276 952, 288 932, 302 922 Z" fill="#96493c" opacity="0.78"/>
+      <path d="M418 908 C 440 924, 456 946, 468 972 C 456 952, 438 932, 416 918 Z" fill="#7d3c32" opacity="0.7"/>
+    </g>
+    <!-- 玉佩 -->
+    <g>
+      <path d="M398 926 C 398 942, 396 952, 394 960" fill="none" stroke="#3e4a4a" stroke-width="1.6"/>
+      <circle cx="393" cy="970" r="10" fill="none" stroke="#5d8e86" stroke-width="4"/>
+      <circle cx="393" cy="970" r="3" fill="#5d8e86" opacity="0.5"/>
+      <path d="M393 982 L 393 1002" stroke="#3e4a4a" stroke-width="1.6"/>
+      <path d="M393 1002 C 390 1016, 386 1028, 380 1040 M 393 1002 C 394 1016, 396 1030, 398 1042 M 393 1002 C 398 1014, 404 1024, 410 1034" fill="none" stroke="#9c4a3c" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+      <ellipse cx="393" cy="1002" rx="5" ry="3.5" fill="#5d8e86"/>
+    </g>
+
+    <!-- 佩剑 -->
+    <g filter="url(#brushFine)">
+      <path d="M322 890 L 174 1028 L 166 1042 L 180 1038 L 332 900 Z" fill="#2a2927" stroke="#141413" stroke-width="1.4"/>
+      <path d="M318 896 L 180 1030" stroke="#6d6a60" stroke-width="1.4" opacity="0.6"/>
+      <path d="M330 892 L 356 866" stroke="#1d1b19" stroke-width="8" stroke-linecap="round"/>
+      <path d="M334 888 L 356 868" stroke="#5f5540" stroke-width="2" opacity="0.7"/>
+      <path d="M326 902 L 350 876" stroke="#8b7448" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="361" cy="861" r="5.5" fill="none" stroke="#8b7448" stroke-width="3"/>
+      <path d="M362 866 C 372 880, 376 896, 370 914" fill="none" stroke="#8a3b2e" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M364 866 C 378 878, 386 892, 386 908" fill="none" stroke="#a04d3d" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M176 1028 L 166 1044" stroke="#8b7448" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- 颈部 -->
+    <path d="M364 766 L 386 766 L 390 792 L 362 790 Z" fill="#dfc6a9"/>
+
+    <!-- 头部 -->
+    <g filter="url(#brushFine)">
+      <!-- 后发 -->
+      <path d="M348 700 C 334 716, 332 740, 340 760 C 344 770, 352 780, 364 784 C 352 774, 346 756, 346 740 C 346 724, 350 712, 358 702 Z" fill="#252321"/>
+      <!-- 面庞 -->
+      <path d="M350 702 C 366 690, 388 696, 396 712 C 399 720, 398 728, 401 734 C 405 740, 411 746, 411 750 C 411 754, 406 756, 401 755 C 403 760, 401 766, 396 768 C 392 776, 382 780, 370 778 C 354 774, 344 760, 344 740 C 344 724, 346 710, 350 702 Z" fill="#ebd4ba" stroke="#3a332c" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- 耳 -->
+      <path d="M354 730 C 348 728, 347 741, 355 746" fill="#e3c7a8" stroke="#3a332c" stroke-width="1.4"/>
+      <!-- 鬓发 -->
+      <path d="M350 712 C 346 724, 346 738, 350 748" fill="none" stroke="#2a2725" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- 眉 -->
+      <path d="M378 722 C 386 716, 394 716, 400 720" fill="none" stroke="#221f1d" stroke-width="3" stroke-linecap="round"/>
+      <!-- 目（仰视） -->
+      <path d="M383 731 C 388 727, 394 727, 398 731" fill="none" stroke="#1c1a18" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="392" cy="731" r="2.1" fill="#1c1a18"/>
+      <path d="M385 734 C 389 736, 394 736, 397 734" fill="none" stroke="#3a332c" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- 鼻翼 / 法令 -->
+      <path d="M398 752 C 394 756, 392 760, 392 764" fill="none" stroke="#5c4a3a" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+      <!-- 口（微启吟诵） -->
+      <path d="M388 761 C 392 759, 398 759, 402 762 C 398 764, 392 764, 388 761 Z" fill="#3b2a22"/>
+      <!-- 髭 -->
+      <path d="M402 753 C 393 754, 382 760, 370 774 C 384 768, 394 763, 403 758 Z" fill="#2a2826"/>
+      <path d="M400 756 C 392 760, 384 768, 376 780 C 386 772, 394 766, 401 760 Z" fill="#2a2826" opacity="0.85"/>
+      <!-- 长髯 -->
+      <g fill="#2b2927">
+        <path d="M398 768 C 396 798, 388 830, 370 860 C 386 828, 394 798, 392 768 Z"/>
+        <path d="M390 772 C 386 804, 376 836, 356 866 C 374 836, 382 804, 384 772 Z"/>
+        <path d="M380 776 C 374 806, 362 838, 342 864 C 360 834, 370 804, 374 776 Z"/>
+        <path d="M372 780 C 364 804, 352 826, 334 844 C 350 820, 360 800, 366 780 Z" opacity="0.8"/>
+      </g>
+      <g fill="none" stroke="#77736b" stroke-width="1.3" stroke-linecap="round" opacity="0.75">
+        <path d="M392 786 C 388 812, 380 838, 366 858"/>
+        <path d="M382 790 C 376 814, 366 838, 350 860"/>
+        <path d="M372 792 C 364 812, 352 830, 338 846"/>
+      </g>
+    </g>
+
+    <!-- 切云高冠 -->
+    <g filter="url(#brushFine)">
+      <!-- 冠缨 -->
+      <path d="M340 696 C 316 704, 296 696, 270 710 C 290 706, 312 714, 338 704 Z" fill="#7b3a30"/>
+      <path d="M340 700 C 318 716, 300 718, 278 736 C 298 726, 318 722, 340 708 Z" fill="#8a463a" opacity="0.85"/>
+      <!-- 冠身 -->
+      <path d="M338 702 C 334 674, 340 642, 348 618 C 352 604, 376 600, 384 614 C 392 640, 398 672, 400 700 C 384 692, 356 692, 338 702 Z" fill="#1f1e1d" stroke="#101010" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M356 624 C 354 646, 352 670, 354 690" fill="none" stroke="#6a6a66" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+      <path d="M338 694 C 358 686, 384 686, 400 694 L 399 703 C 382 695, 358 695, 339 704 Z" fill="#3d3b38"/>
+      <path d="M344 690 C 362 684, 382 684, 396 690" fill="none" stroke="#9a8b62" stroke-width="1.6" opacity="0.8"/>
+    </g>
+
+    <!-- 前手（吟诵手势） -->
+    <g>
+      <path d="M448 854 C 450 842, 456 834, 466 829 C 472 826, 477 829, 474 835 C 481 834, 486 838, 482 844 C 479 849, 472 852, 466 855 C 460 858, 452 859, 448 854 Z" fill="#ebd4ba" stroke="#3a332c" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M466 836 C 472 838, 476 842, 478 846 M 460 842 C 466 844, 470 848, 472 851" fill="none" stroke="#5c4a3a" stroke-width="1.2" opacity="0.7" stroke-linecap="round"/>
+    </g>
+
+    <!-- 前袖（宽袍大袖） -->
+    <g filter="url(#brushFine)">
+      <path d="M404 798 C 430 804, 456 822, 476 848 C 484 860, 478 872, 466 878 C 458 881, 448 878, 442 870 C 446 914, 436 966, 406 1014 C 396 984, 392 942, 398 900 C 400 862, 396 826, 404 798 Z" fill="url(#sleeveGrad)" stroke="#2e3233" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M442 870 C 450 862, 460 860, 470 864" fill="none" stroke="#2e3233" stroke-width="2.2" opacity="0.7"/>
+      <path d="M432 872 C 430 912, 422 952, 410 992" fill="none" stroke="#525c5d" stroke-width="2" opacity="0.48"/>
+      <path d="M452 874 C 452 912, 444 952, 428 986" fill="none" stroke="#525c5d" stroke-width="1.8" opacity="0.4"/>
+      <path d="M410 806 C 434 814, 454 830, 468 848" fill="none" stroke="#f3eee2" stroke-width="2.2" opacity="0.6"/>
+      <path d="M408 1012 C 424 990, 436 956, 442 920" fill="none" stroke="#7e8c8f" stroke-width="2.4" opacity="0.35" filter="url(#blur2)"/>
+    </g>
+  </g>
+
+  <!-- 题款 -->
+  <g font-family="KaiTi, STKaiti, 'Kaiti SC', 'Noto Serif CJK SC', SimSun, serif" fill="#1f1d1a">
+    <g font-size="62" text-anchor="middle" opacity="0.92">
+      <text x="792" y="152">屈</text>
+      <text x="792" y="218">原</text>
+      <text x="792" y="284">行</text>
+      <text x="792" y="350">吟</text>
+      <text x="792" y="416">图</text>
+    </g>
+    <g font-size="27" text-anchor="middle" opacity="0.82">
+      <text x="728" y="174">路</text>
+      <text x="728" y="206">漫</text>
+      <text x="728" y="238">漫</text>
+      <text x="728" y="270">其</text>
+      <text x="728" y="302">修</text>
+      <text x="728" y="334">远</text>
+      <text x="728" y="366">兮</text>
+    </g>
+    <g font-size="27" text-anchor="middle" opacity="0.82">
+      <text x="694" y="174">吾</text>
+      <text x="694" y="206">将</text>
+      <text x="694" y="238">上</text>
+      <text x="694" y="270">下</text>
+      <text x="694" y="302">而</text>
+      <text x="694" y="334">求</text>
+      <text x="694" y="366">索</text>
+    </g>
+    <g font-size="22" text-anchor="middle" opacity="0.66">
+      <text x="660" y="200">丙</text>
+      <text x="660" y="228">午</text>
+      <text x="660" y="256">冬</text>
+      <text x="660" y="284">月</text>
+      <text x="660" y="312">写</text>
+      <text x="660" y="340">于</text>
+      <text x="660" y="368">江</text>
+      <text x="660" y="396">畔</text>
+    </g>
+  </g>
+
+  <!-- 印章 -->
+  <g>
+    <rect x="710" y="390" width="36" height="36" rx="3" fill="#b23a2e" opacity="0.92"/>
+    <text x="728" y="406" font-family="KaiTi, STKaiti, SimSun, serif" font-size="15" fill="#f6efdf" text-anchor="middle">求</text>
+    <text x="728" y="421" font-family="KaiTi, STKaiti, SimSun, serif" font-size="15" fill="#f6efdf" text-anchor="middle">索</text>
+    <rect x="774" y="440" width="38" height="38" rx="3" fill="#b23a2e" opacity="0.9"/>
+    <text x="793" y="457" font-family="KaiTi, STKaiti, SimSun, serif" font-size="16" fill="#f6efdf" text-anchor="middle">行</text>
+    <text x="793" y="473" font-family="KaiTi, STKaiti, SimSun, serif" font-size="16" fill="#f6efdf" text-anchor="middle">吟</text>
+  </g>
+
+  <!-- 纸纹 / 做旧 -->
+  <rect width="900" height="1400" fill="#fff" filter="url(#grain)" opacity="0.55" style="mix-blend-mode:multiply"/>
+  <rect width="900" height="1400" fill="url(#vignette)"/>
+
+  <!-- 装裱边线 -->
+  <rect x="18" y="18" width="864" height="1364" fill="none" stroke="#5e5648" stroke-width="2" opacity="0.55"/>
+  <rect x="28" y="28" width="844" height="1344" fill="none" stroke="#5e5648" stroke-width="1" opacity="0.35"/>
+</svg>

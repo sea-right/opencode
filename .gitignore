@@ -1,0 +1,6 @@
+﻿# Large binaries (keep local)
+*.mp4
+*.mp3
+*.pptx
+*.png
+bgm-frames.png
