@@ -88,3 +88,12 @@ git push                 # 上傳到遠端（已設追蹤時）
 - `Your branch is up to date with 'origin/main'`：只比對上次抓下來的紀錄，不代表 GitHub 沒新東西；要確認請 `git pull` / `git fetch`。
 - `git branch -d` 成功 = 該分支已合併；這也可用來驗證是否已合併。
 - 提交訊息建議用動詞開頭：`docs: ...`、`feat: ...`、`fix: ...`。
+
+## 8. 名詞直覺理解：fetch / merge / pull / watch
+
+- **`fetch`** = 把遠端的東西**取回來**（放在門口籃子，還沒搬進房間；只更新遠端紀錄，不改工作區檔案）。
+- **`merge`** = 把**某個指定的分支/提交**併進你**目前所在的分支**（本機分支也能合，不一定來自遠端）。
+- **`pull`** = `fetch` + `merge`（先取回遠端更新，再把它併進本機目前分支）。
+- **`watch`**（GitHub 網頁按鈕）= 訂閱通知（有新 issue / release 通知你），跟拉程式碼無關。
+
+為什麼 `fetch` 不叫 `watch`：`fetch` 英文本意是「去把東西叼/取回來」，它會真的下載並寫入 `.git` 資料，不是純看；而 `watch` 這個名字在 GitHub 已被「訂閱通知」佔用。
